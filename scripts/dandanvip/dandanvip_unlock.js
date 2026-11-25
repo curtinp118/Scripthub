@@ -1,4 +1,4 @@
-/****************************** 
+/******************************
 脚本功能：蛋蛋不语 - 解锁会员
 Version  : v1.1.0
 更新时间：2026-06-01
@@ -10,9 +10,9 @@ Platform : Quantumult X / Loon / Surge
 
 [rewrite_local]
 ^http:\/\/38\.76\.202\.248:8000\/.*profiles.* url script-response-body https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/dandanvip/dandanvip_unlock.js
-
+^https:\\/\\/supabase\.opengl\.top\\/.*profiles.* url script-response-body https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/dandanvip/dandanvip_unlock.js
 [MITM]
-hostname = 38.76.202.248
+hostname = 38.76.202.248 ,supabase.opengl.top
 *******************************/
 
 // ========== 三端适配层 ==========

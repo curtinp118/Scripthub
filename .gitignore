@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Local-only agent skills and notes
+skills/
+.codex/
+.hermes/
+
+# Local scratch and generated outputs
+.tmp/
+tmp/
+temp/
+artifacts/
+archives/
+*.log
+logs/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.mobileconfig
+*token*
+*secret*
+*cookie*
+*Cookie*
+
+# Dependencies and caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+
+# Editor and IDE metadata
+.idea/
+.vscode/
+*.swp
+*.swo
