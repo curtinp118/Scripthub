@@ -10,7 +10,7 @@ Platform : Quantumult X / Loon / Surge
 
 [rewrite_local]
 ^http:\/\/38\.76\.202\.248:8000\/.*profiles.* url script-response-body https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/dandanvip/dandanvip_unlock.js
-^https:\\/\\/supabase\.opengl\.top\\/.*profiles.* url script-response-body https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/dandanvip/dandanvip_unlock.js
+^https:\/\/supabase\.opengl\.top\/+rest\/v1\/profiles(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/dandanvip/dandanvip_unlock.js
 [MITM]
 hostname = 38.76.202.248 ,supabase.opengl.top
 *******************************/
