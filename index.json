@@ -112,5 +112,13 @@
     "author": "Curtinp118",
     "platforms": ["QX", "Loon", "Surge"],
     "updated": "2026-10-17"
+  },
+  {
+    "name": "guwendao",
+    "file": "scripts/guwendao/guwendao.js",
+    "desc": "古文岛 - 解锁 VIP/SVIP 到期时间与手机号展示",
+    "author": "curtinp118",
+    "platforms": ["QX", "Loon", "Surge"],
+    "updated": "2026-12-01"
   }
 ]
