@@ -8,6 +8,7 @@
 - `phoneNum` 改为 `18888888888`
 - `nicheng`（昵称）改为 `TG@curtinp118`
 - `jingyan`（经验）与 `suiyin`（碎银）改为 `999999`
+- `downloadNum`（下载次数）改为 `999999`
 - 其余字段（`id`、`pwd`、`upTime` 等）保持服务端原值
 
 ## 支持平台

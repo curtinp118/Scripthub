@@ -4,7 +4,7 @@ Version  : v1.0.0
 更新时间：2026-12-01
 作者：curtinp118
 Platform : Quantumult X / Loon / Surge
-脚本功能：解锁古文岛 VIP/SVIP、经验、碎银、昵称与手机号
+脚本功能：解锁古文岛 VIP/SVIP、经验、碎银、下载次数、昵称与手机号
 
 使用说明：
 打开古文岛 App 进入「我的」页面即可生效。
@@ -64,6 +64,7 @@ var PHONE_NUM = "18888888888";
 var NICHENG = "TG@Curtinp118";
 var JINGYAN = 999999;
 var SUIYIN = 999999;
+var DOWNLOAD_NUM = 999999;
 
 function getPlatform() {
   if (isQX) return "Quantumult X";
@@ -100,6 +101,7 @@ function patchUser(user) {
   user.nicheng = NICHENG;
   user.jingyan = JINGYAN;
   user.suiyin = SUIYIN;
+  user.downloadNum = DOWNLOAD_NUM;
 }
 
 function run() {
@@ -143,6 +145,7 @@ function run() {
   Logger.field("Phone", user.phoneNum);
   Logger.field("Jingyan", user.jingyan);
   Logger.field("Suiyin", user.suiyin);
+  Logger.field("Download", user.downloadNum);
 
   patchUser(user);
 
