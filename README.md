@@ -24,7 +24,7 @@
 | notability | Notability - 解锁会员 | QX / Loon / Surge | - |
 | 2bulu | 两步路 - 解锁 VIP/SVIP 会员信息 | QX / Loon / Surge | - |
 | finepro | Fine Pro - 解锁 RevenueCat 会员权益 | QX / Loon / Surge | - |
-| guwendao | 古文岛 - 解锁 VIP/SVIP 到期时间与手机号展示 | QX / Loon / Surge | - |
+| guwendao | 古文岛 - 解锁会员权益并放行下载/分享次数校验 | QX / Loon / Surge | - |
 
 ## TG 频道
 

@@ -116,7 +116,7 @@
   {
     "name": "guwendao",
     "file": "scripts/guwendao/guwendao.js",
-    "desc": "古文岛 - 解锁 VIP/SVIP 到期时间与手机号展示",
+    "desc": "古文岛 - 解锁会员权益并放行下载/分享次数校验",
     "author": "curtinp118",
     "platforms": ["QX", "Loon", "Surge"],
     "updated": "2026-12-01"
