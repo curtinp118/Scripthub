@@ -2,7 +2,7 @@
 
 ## 功能说明
 
-- MITM 重写 `api.nrd.nie.163.com/api/v1/web/user/info` 响应体，解锁网易UU远程会员状态
+- MITM 重写 `api.nrd.nie.163.com/api/v1/web/user/info`（web 端）与 `api.nrd.nie.163.com/api/v1/user/info`（App 端）响应体，解锁网易UU远程会员状态
 - `nickname` 改为 `18888888888`
 - `member_type` 改为 `2`
 - `member_display_status` 改为 `1`
@@ -29,7 +29,7 @@
 
 ```ini
 [rewrite_local]
-^https:\/\/api\.nrd\.nie\.163\.com\/api\/v1\/web\/user\/info$ url script-response-body https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/uu-remote/uu_remote.js
+^https:\/\/api\.nrd\.nie\.163\.com\/api\/v1\/(?:web\/)?user\/info$ url script-response-body https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/uu-remote/uu_remote.js
 
 [MITM]
 hostname = api.nrd.nie.163.com
@@ -39,7 +39,7 @@ hostname = api.nrd.nie.163.com
 
 ```ini
 [Script]
-http-response ^https:\/\/api\.nrd\.nie\.163\.com\/api\/v1\/web\/user\/info$ script-path=https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/uu-remote/uu_remote.js, requires-body=true, timeout=10, tag=网易UU远程VIP解锁, enable=true
+http-response ^https:\/\/api\.nrd\.nie\.163\.com\/api\/v1\/(?:web\/)?user\/info$ script-path=https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/uu-remote/uu_remote.js, requires-body=true, timeout=10, tag=网易UU远程VIP解锁, enable=true
 
 [MITM]
 hostname = api.nrd.nie.163.com
@@ -49,7 +49,7 @@ hostname = api.nrd.nie.163.com
 
 ```ini
 [Script]
-网易UU远程VIP解锁 = type=http-response,pattern=^https:\/\/api\.nrd\.nie\.163\.com\/api\/v1\/web\/user\/info$,requires-body=1,max-size=1048576,binary-body-mode=0,timeout=888,script-path=https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/uu-remote/uu_remote.js
+网易UU远程VIP解锁 = type=http-response,pattern=^https:\/\/api\.nrd\.nie\.163\.com\/api\/v1\/(?:web\/)?user\/info$,requires-body=1,max-size=1048576,binary-body-mode=0,timeout=888,script-path=https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/uu-remote/uu_remote.js
 
 [MITM]
 hostname = %APPEND% api.nrd.nie.163.com
@@ -63,4 +63,5 @@ hostname = %APPEND% api.nrd.nie.163.com
 
 ## 更新记录
 
+- v1.1.0 - 新增 App 端 `/api/v1/user/info` 接口；结构不符时原样放行
 - v1.0.0 - 初始版本
