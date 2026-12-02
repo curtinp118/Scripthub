@@ -120,5 +120,13 @@
     "author": "curtinp118",
     "platforms": ["QX", "Loon", "Surge"],
     "updated": "2026-12-01"
+  },
+  {
+    "name": "uu-remote",
+    "file": "scripts/uu-remote/uu_remote.js",
+    "desc": "网易UU远程 - 解锁会员状态与金币",
+    "author": "curtinp118",
+    "platforms": ["QX", "Loon", "Surge"],
+    "updated": "2026-12-01"
   }
 ]

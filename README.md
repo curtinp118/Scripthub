@@ -25,6 +25,7 @@
 | 2bulu | 两步路 - 解锁 VIP/SVIP 会员信息 | QX / Loon / Surge | - |
 | finepro | Fine Pro - 解锁 RevenueCat 会员权益 | QX / Loon / Surge | - |
 | guwendao | 古文岛 - 解锁会员权益并放行下载/分享次数校验 | QX / Loon / Surge | - |
+| uu-remote | 网易UU远程 - 解锁会员状态与金币 | QX / Loon / Surge | - |
 
 ## TG 频道
 
